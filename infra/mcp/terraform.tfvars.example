@@ -1,0 +1,7 @@
+project_id            = "your-gcp-project-id"
+region                = "europe-west4"
+bucket_name           = "your-bucket-name"
+db_host               = "your-db-public-ip"
+db_name               = "rag_db"
+db_user               = "rag_user"
+db_password_secret_id = "rag-db-password"
